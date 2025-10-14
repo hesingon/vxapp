@@ -1,0 +1,242 @@
+.profile-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #6190E8 0%, #f5f5f5 400px);
+
+  .profile-scroll {
+    height: 100vh;
+  }
+
+  .user-card {
+    display: flex;
+    align-items: center;
+    padding: 60px 40px;
+    margin: 40px 30px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+    .user-avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 60px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 30px;
+    }
+
+    .user-info {
+      flex: 1;
+
+      .user-name {
+        display: block;
+        font-size: 36px;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 8px;
+      }
+
+      .user-id {
+        display: block;
+        font-size: 26px;
+        color: #999;
+      }
+    }
+  }
+
+  .stats-section {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 30px;
+    margin: 0 30px 30px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex: 1;
+
+      .stat-value {
+        font-size: 40px;
+        font-weight: 700;
+        color: #6190E8;
+        margin-bottom: 8px;
+      }
+
+      .stat-label {
+        font-size: 24px;
+        color: #999;
+      }
+    }
+
+    .stat-divider {
+      width: 1px;
+      background: #f0f0f0;
+      margin: 0 20px;
+    }
+  }
+
+  .favorites-section,
+  .settings-section {
+    margin: 30px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 30px;
+
+      .section-title {
+        font-size: 32px;
+        font-weight: 700;
+        color: #333;
+      }
+    }
+
+    .empty-state {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 80px 20px;
+
+      .empty-text {
+        font-size: 28px;
+        color: #666;
+        margin: 20px 0 12px;
+      }
+
+      .empty-subtext {
+        font-size: 24px;
+        color: #999;
+        text-align: center;
+      }
+    }
+
+    .favorites-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      .favorite-item {
+        display: flex;
+        background: #fafafa;
+        border-radius: 16px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: transform 0.2s;
+
+        &:active {
+          transform: scale(0.98);
+        }
+
+        .favorite-image {
+          width: 200px;
+          height: 160px;
+          flex-shrink: 0;
+        }
+
+        .favorite-content {
+          flex: 1;
+          padding: 20px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+
+          .favorite-title {
+            font-size: 28px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+          }
+
+          .favorite-info {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 12px;
+
+            .favorite-location {
+              font-size: 24px;
+              color: #999;
+            }
+          }
+
+          .favorite-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .favorite-price {
+              display: flex;
+              align-items: baseline;
+              gap: 4px;
+
+              .price-amount {
+                font-size: 30px;
+                font-weight: 700;
+                color: #6190E8;
+              }
+
+              .price-unit {
+                font-size: 22px;
+                color: #999;
+              }
+            }
+
+            .favorite-type {
+              padding: 4px 12px;
+              background: #e8f0fe;
+              color: #6190E8;
+              border-radius: 10px;
+              font-size: 22px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .settings-section {
+    margin-bottom: 60px;
+
+    .setting-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid #f0f0f0;
+      cursor: pointer;
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      &:active {
+        opacity: 0.7;
+      }
+
+      .setting-left {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+
+        .setting-text {
+          font-size: 28px;
+          color: #333;
+        }
+      }
+    }
+  }
+}
+
